@@ -18,10 +18,10 @@ class Solution {
         if (num == 2) return true;
         if (num % 2 == 0) return false;
 
-        for (int d = 3; d * d <= num; d += 2) {
+        for (int d = 3; (long) d * d <= num; d += 2) {
 
             if (num % d == 0) return false;
-            
+
         }
 
         return true;
