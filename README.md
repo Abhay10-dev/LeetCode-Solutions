@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
@@ -490,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0257-binary-tree-paths](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 ## Breadth-First Search
