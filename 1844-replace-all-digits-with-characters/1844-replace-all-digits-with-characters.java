@@ -16,12 +16,6 @@ class Solution {
     }
 
     private char shift(char c, int n){
-        char res = c;
-
-        for(int i=0; i <= n; i++){
-            res = (char)(c + i);
-        }
-
-        return res;
+        return (char)(c + n);
     }
 }
