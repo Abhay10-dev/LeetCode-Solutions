@@ -18,8 +18,6 @@ class Solution {
 
         //-------------- Brute Force O(n^3) -------------------------//
 
-        // List<List<String>> outer = new ArrayList<>();
-
         // for(int i=1; i <= n; i++){
         //     List<String> inner = new ArrayList<>();
 
@@ -28,30 +26,26 @@ class Solution {
 
         //     while(left < n && right <= n){
         //         String sub = s.substring(left, right);
-
         //         inner.add(sub);
-    
+
         //         left++;
         //         right++;
         //     }
-        //     outer.add(inner);
-        // }
-
-        // for (List<String> inner : outer) {
-        
-        //     for (int i=0; i < inner.size(); i++) {
+            
+        //     for (int j=0; j < inner.size(); j++) {
         //         Set<Character> set = new HashSet<>();
-        //         String str = inner.get(i);
+        //         String str = inner.get(j);
 
-        //         for(int j=0; j < str.length(); j++){
-        //             char c = str.charAt(j);
+        //         for(int k=0; k < str.length(); k++){
+        //             char c = str.charAt(k);
 
         //             if(set.add(c)){
         //                 total++;
         //             }
         //         }
         //     }
-        // }   
+            
+        // }  
 
         return total;
     }
