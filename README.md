@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0372-super-pow](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0372-super-pow) |
 | [0415-add-strings](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1486-xor-operation-in-an-array](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -536,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1763-longest-nice-substring](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/1763-longest-nice-substring) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Abhay10-dev/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
